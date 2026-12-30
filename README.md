@@ -44,3 +44,6 @@ PROGRAM:
 OUTPUT:
 
 RESULT:
+# MODEL GRAPH
+
+![Model Graph](model-graph.jpg)
